@@ -1,0 +1,125 @@
+body {
+    background-color: rgb(255, 255, 255);
+    color: rgb(63, 83, 141);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+Cabecera  {
+    background-color: #191955;
+    color: white;
+    padding: 70px;
+    text-align: center;
+    gap: 50px;
+}
+
+.categoria {
+    font-family: 'Arial Black', sans-serif;
+    display: flex;
+    gap: 50px;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0;
+    background-color: #4162b5;
+    color: rgb(255, 255, 255);
+    padding: 20px;
+}
+h1 {
+  font-family: "Redaction 50", serif;
+  font-weight: 700;
+  font-style: normal;
+    color: rgb(31, 25, 56);
+    font-size: 40px;
+    margin-bottom: 25px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.contenido {
+    display:flex;
+    justify-content: left;
+    align-items: center;
+    flex-direction: column;
+    max-width: 2000px;
+    margin: 0 auto;
+    padding: 10px;
+    background-color: #ffffff;
+    border-radius: 8px;
+}
+
+.imagenbandera {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 80px;
+    margin-bottom: 20px;
+}
+
+.texto {
+    display: block;
+    justify-content: left;
+    align-items: right;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    color: rgb(10, 11, 34);
+}
+
+.Portada {
+    background-image: url(Homepage.jpg);
+    background-color: #191955;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    text-align: center;
+    box-sizing: border-box;
+     font-family: ArialFamiljen Grotesk, bold;
+     font-size: 50px;
+}
+
+.Portada h2 {
+    transform: translateY(-90px);
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+    background-color: #ffffff00;
+    padding: 10px 0;
+}
+
+.menu a {
+    color: #272846;
+    background-color: #d1d5ff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 20px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.categoria .menu a.contacto {
+    background-color: #ffffff;
+}
+
+.menu a:hover {
+    background-color: #182546;
+    color: #ffffff;
+}
+
+.categoria .menu a.contacto a:hover {
+    background-color: #182546;
+    color: #ffffff;
+}
